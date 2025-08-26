@@ -1,0 +1,31 @@
+Car Overview Dashboard 🚗📊
+
+This repository contains a **Power BI Dashboard** focused on car-related data analysis.  
+The dashboard provides insights into car sales, performance, and key metrics.
+
+📌 Features
+  - Overview of car models and categories
+  - Sales distribution across regions
+  - Price analysis and comparison
+  - Performance KPIs
+
+🛠️ Tools Used
+  - Power BI Desktop
+  - Excel/CSV datasets (processed)
+  - Data visualization best practices
+
+📂 File
+  - `Car_Overview_Dashboard.pbix` → Open in Power BI Desktop
+
+🚀 How to Use
+  1. Download the `.pbix` file from this repository.
+  2. Open it in **Power BI Desktop**.
+  3. Explore interactive filters, visuals, and insights.
+
+📈 Future Plans
+  - Add more dashboards (e.g., Car Sales Trends, Customer Segmentation, Market Insights).
+  - Connect with live datasets (SQL, APIs).
+
+---
+👤 **Author:** M. Usman Fakhar  
+
